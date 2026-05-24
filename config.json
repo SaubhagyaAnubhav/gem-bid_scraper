@@ -1,0 +1,16 @@
+{
+    "search_url": "https://bidplus.gem.gov.in/all-bids",
+    "base_domain": "https://bidplus.gem.gov.in",
+    "target_records": 50,
+    "output_file": "data/gem_bids_data.csv",
+    "delays": {
+        "min": 1.5,
+        "max": 3.2
+    },
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "selectors": {
+        "bid_status_checkbox": "#bidrastatus",
+        "bid_awarded_checkbox": "#bid_awarded",
+        "listing_card": "div.card"
+    }
+}
